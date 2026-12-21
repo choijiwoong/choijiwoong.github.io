@@ -129,11 +129,11 @@ comments:
     issue_term: # < url | pathname | title | ...>
   # Giscus options › https://giscus.app
   giscus:
-    repo: # <gh-username>/<repo>
-    repo_id:
-    category:
-    category_id:
-    mapping: # optional, default to 'pathname'
+    repo: choijiwoong/choijiwoong.github.io
+    repo_id: R_kgDOWb7yNw
+    category: Announcements
+    category_id: # giscus.app에서 받은 값 입력 후 위 provider를 giscus로 설정
+    mapping: pathname # optional, default to 'pathname'
     strict: # optional, default to '0'
     input_position: # optional, default to 'bottom'
     lang: # optional, default to the value of `site.lang`
