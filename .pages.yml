@@ -1,0 +1,42 @@
+media:
+  input: assets/img/posts
+  output: /assets/img/posts
+  categories: [image]
+  rename: random
+
+content:
+  - name: posts
+    label: 글
+    type: collection
+    path: _posts
+    exclude: [.placeholder]
+    filename:
+      template: '{year}-{month}-{day}-{hour}{minute}{second}.md'
+      field: create
+    view:
+      primary: title
+      fields: [title, date]
+    fields:
+      - name: title
+        label: 제목
+        type: string
+        required: true
+      - name: date
+        label: 날짜
+        type: date
+        required: true
+        options:
+          time: true
+          timezone: Asia/Seoul
+          format: "yyyy-MM-dd HH:mm:ss XX"
+      - name: categories
+        label: 카테고리
+        type: string
+        list: true
+      - name: tags
+        label: 태그
+        type: string
+        list: true
+      - name: body
+        label: 본문
+        type: rich-text
